@@ -1,0 +1,232 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary-600 to-primary-400;
+  }
+  
+  .bg-gradient-animated {
+    background: linear-gradient(-45deg, #0ea5e9, #0284c7, #0369a1, #075985);
+    background-size: 400% 400%;
+    animation: gradient 15s ease infinite;
+  }
+
+  /* Glassmorphism effect */
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+
+  .glass-dark {
+    @apply bg-black/10 backdrop-blur-md border border-black/20;
+  }
+
+  /* 3D transform utilities */
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+  /* Animated gradient text */
+  .gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r;
+    background-size: 200% auto;
+    animation: gradient-text 3s linear infinite;
+  }
+
+  @keyframes gradient-text {
+    to {
+      background-position: 200% center;
+    }
+  }
+
+  /* Glow effects */
+  .glow-blue {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+  }
+
+  .glow-purple {
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+  }
+
+  .glow-cyan {
+    box-shadow: 0 0 20px rgba(6, 182, 212, 0.5);
+  }
+
+  /* Floating animation */
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  /* Shimmer effect */
+  @keyframes shimmer {
+    0% {
+      background-position: -1000px 0;
+    }
+    100% {
+      background-position: 1000px 0;
+    }
+  }
+
+  .shimmer {
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.2),
+      transparent
+    );
+    background-size: 1000px 100%;
+    animation: shimmer 2s infinite;
+  }
+
+  /* Football field pattern */
+  .football-field {
+    background-image: 
+      linear-gradient(to right, #22c55e 0%, #22c55e 50%, transparent 50%, transparent 100%),
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 49px,
+        rgba(255, 255, 255, 0.1) 49px,
+        rgba(255, 255, 255, 0.1) 50px
+      ),
+      repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 49px,
+        rgba(255, 255, 255, 0.1) 49px,
+        rgba(255, 255, 255, 0.1) 50px
+      );
+    background-size: 100% 100%, 50px 50px, 50px 50px;
+    background-position: center, 0 0, 0 0;
+  }
+
+  /* Football ball animation */
+  @keyframes football-rotate {
+    0% {
+      transform: rotate(0deg) translateX(0);
+    }
+    25% {
+      transform: rotate(90deg) translateX(20px);
+    }
+    50% {
+      transform: rotate(180deg) translateX(0);
+    }
+    75% {
+      transform: rotate(270deg) translateX(-20px);
+    }
+    100% {
+      transform: rotate(360deg) translateX(0);
+    }
+  }
+
+  .animate-football {
+    animation: football-rotate 8s ease-in-out infinite;
+  }
+
+  /* Football field lines */
+  .field-lines {
+    background-image: 
+      /* Center circle */
+      radial-gradient(circle, transparent 60px, rgba(255, 255, 255, 0.15) 60px, rgba(255, 255, 255, 0.15) 65px, transparent 65px),
+      /* Center line */
+      linear-gradient(to right, transparent 48%, rgba(255, 255, 255, 0.2) 48%, rgba(255, 255, 255, 0.2) 52%, transparent 52%),
+      /* Penalty boxes */
+      linear-gradient(to right, transparent 10%, rgba(255, 255, 255, 0.15) 10%, rgba(255, 255, 255, 0.15) 12%, transparent 12%),
+      linear-gradient(to right, transparent 88%, rgba(255, 255, 255, 0.15) 88%, rgba(255, 255, 255, 0.15) 90%, transparent 90%);
+    background-size: 100% 100%, 100% 2px, 100% 100%, 100% 100%;
+    background-position: center, center, center, center;
+  }
+
+  /* Typing animation */
+  @keyframes typing {
+    from {
+      width: 0;
+    }
+    to {
+      width: 100%;
+    }
+  }
+
+  @keyframes blink {
+    50% {
+      border-color: transparent;
+    }
+  }
+
+  .typing-effect {
+    overflow: hidden;
+    border-right: 3px solid;
+    white-space: nowrap;
+    animation: typing 3.5s steps(40, end), blink 0.75s step-end infinite;
+  }
+
+  /* 3D Football field perspective */
+  .field-3d {
+    transform: perspective(1000px) rotateX(60deg) scale(1.2);
+    transform-origin: center;
+  }
+
+  /* Particle burst */
+  @keyframes particle-burst {
+    0% {
+      transform: scale(0) translateY(0);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1) translateY(-100px);
+      opacity: 0;
+    }
+  }
+
+  .particle-burst {
+    animation: particle-burst 2s ease-out infinite;
+  }
+
+  /* Glitch effect */
+  @keyframes glitch {
+    0%, 100% {
+      transform: translate(0);
+    }
+    20% {
+      transform: translate(-2px, 2px);
+    }
+    40% {
+      transform: translate(-2px, -2px);
+    }
+    60% {
+      transform: translate(2px, 2px);
+    }
+    80% {
+      transform: translate(2px, -2px);
+    }
+  }
+
+  .glitch-effect {
+    animation: glitch 0.3s infinite;
+  }
+}
+
