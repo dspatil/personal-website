@@ -22,54 +22,49 @@ export default function Hero() {
   return (
     <section 
       id="home" 
-      className="min-h-screen flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900"
+      className="min-h-screen flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-slate-950 via-deep-950 to-slate-950"
       style={{
-        background: `radial-gradient(circle at ${mousePosition.x}% ${mousePosition.y}%, rgba(34, 197, 94, 0.1) 0%, transparent 50%), linear-gradient(to bottom right, #0f172a, #1e3a8a, #0f172a)`
+        background: `radial-gradient(circle at ${mousePosition.x}% ${mousePosition.y}%, rgba(34, 197, 94, 0.08) 0%, transparent 50%), linear-gradient(to bottom right, #0a0f1a, #1e3a8a, #0a0f1a)`
       }}
     >
-      {/* Animated gradient mesh background */}
+      {/* Animated gradient mesh background - deeper, more subtle */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -right-40 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
-        <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
-        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-cyan-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000"></div>
+        <div className="absolute -top-40 -right-40 w-96 h-96 bg-deep-700 rounded-full mix-blend-multiply filter blur-3xl opacity-15 animate-blob"></div>
+        <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-deep-600 rounded-full mix-blend-multiply filter blur-3xl opacity-15 animate-blob animation-delay-2000"></div>
+        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-deep-500 rounded-full mix-blend-multiply filter blur-3xl opacity-15 animate-blob animation-delay-4000"></div>
       </div>
 
       {/* Animated grid pattern */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px] [mask-image:radial-gradient(ellipse_80%_50%_at_50%_0%,#000_70%,transparent_110%)]"></div>
 
-      {/* Interactive 3D Football Field Pattern */}
-      <div className="absolute inset-0 opacity-10 pointer-events-none">
+      {/* Subtle Football Field Pattern - More Professional */}
+      <div className="absolute inset-0 opacity-[0.03] pointer-events-none">
         <motion.div
           className="absolute inset-0"
           animate={{
-            scale: [1, 1.1, 1],
-            rotate: [0, 2, 0],
+            scale: [1, 1.05, 1],
           }}
           transition={{
-            duration: 20,
+            duration: 25,
             repeat: Infinity,
             ease: 'linear',
           }}
         >
-          {/* Football field grid */}
-          <div className="absolute inset-0 bg-[repeating-linear-gradient(0deg,transparent,transparent 49px,rgba(34,197,94,0.2) 49px,rgba(34,197,94,0.2) 50px)] bg-[size:50px_50px]"></div>
-          <div className="absolute inset-0 bg-[repeating-linear-gradient(90deg,transparent,transparent 49px,rgba(34,197,94,0.2) 49px,rgba(34,197,94,0.2) 50px)] bg-[size:50px_50px]"></div>
+          {/* Subtle football field grid */}
+          <div className="absolute inset-0 bg-[repeating-linear-gradient(0deg,transparent,transparent 49px,rgba(34,197,94,0.15) 49px,rgba(34,197,94,0.15) 50px)] bg-[size:50px_50px]"></div>
+          <div className="absolute inset-0 bg-[repeating-linear-gradient(90deg,transparent,transparent 49px,rgba(34,197,94,0.15) 49px,rgba(34,197,94,0.15) 50px)] bg-[size:50px_50px]"></div>
           
-          {/* Subtle center circle - no animation */}
-          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 border-2 border-green-400/10 rounded-full"></div>
+          {/* Very subtle center circle */}
+          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 border border-green-400/5 rounded-full"></div>
           
-          {/* Center line */}
-          <div className="absolute top-1/2 left-0 right-0 h-1 bg-green-400/20 transform -translate-y-1/2"></div>
-          
-          {/* Goal posts */}
-          <div className="absolute top-1/2 left-0 w-32 h-24 border-2 border-green-400/20 transform -translate-y-1/2 -translate-x-16"></div>
-          <div className="absolute top-1/2 right-0 w-32 h-24 border-2 border-green-400/20 transform -translate-y-1/2 translate-x-16"></div>
+          {/* Very subtle center line */}
+          <div className="absolute top-1/2 left-0 right-0 h-px bg-green-400/8 transform -translate-y-1/2"></div>
         </motion.div>
       </div>
 
-      {/* Animated spotlight effect following mouse */}
+      {/* Subtle spotlight effect following mouse */}
       <motion.div
-        className="absolute w-96 h-96 rounded-full bg-gradient-radial from-green-400/20 via-green-400/10 to-transparent blur-3xl pointer-events-none"
+        className="absolute w-96 h-96 rounded-full bg-gradient-radial from-deep-500/10 via-deep-400/5 to-transparent blur-3xl pointer-events-none"
         animate={{
           x: `${mousePosition.x}%`,
           y: `${mousePosition.y}%`,
@@ -181,8 +176,8 @@ export default function Hero() {
         ))}
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 relative z-10">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left side - Text content */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
@@ -232,7 +227,7 @@ export default function Hero() {
                     initial={{ opacity: 0, scale: 0.8, y: 20 }}
                     animate={{ opacity: 1, scale: 1, y: 0 }}
                     transition={{ duration: 0.8, delay: 0.7, type: "spring", bounce: 0.4 }}
-                    className="block text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400"
+                    className="block text-transparent bg-clip-text bg-gradient-to-r from-deep-300 via-deep-200 to-deep-400"
                   >
                     Deepak Patil
                   </motion.span>
@@ -268,7 +263,7 @@ export default function Hero() {
                       repeat: Infinity,
                       ease: 'linear'
                     }}
-                    className="inline-block bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent bg-[length:200%_auto]"
+                    className="inline-block bg-gradient-to-r from-deep-300 via-deep-200 to-deep-400 bg-clip-text text-transparent bg-[length:200%_auto]"
                   >
                     DevOps & Cloud Architect
                   </motion.span>
@@ -328,7 +323,7 @@ export default function Hero() {
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="group flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-600 to-cyan-600 text-white rounded-xl hover:from-blue-500 hover:to-cyan-500 transition-all shadow-lg hover:shadow-xl hover:shadow-cyan-500/50"
+                className="group flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-deep-600 to-deep-500 text-white rounded-xl hover:from-deep-500 hover:to-deep-400 transition-all shadow-lg hover:shadow-xl hover:shadow-deep-500/50"
               >
                 <Linkedin size={20} />
                 LinkedIn

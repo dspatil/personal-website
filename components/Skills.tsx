@@ -8,7 +8,7 @@ const skillCategories = [
     icon: Cloud,
     title: 'Cloud Platforms',
     skills: ['AWS (7x Certified)', 'GCP', 'Azure', 'Multi-Cloud Architecture'],
-    color: 'from-blue-500 to-blue-600',
+    color: 'from-deep-600 to-deep-500',
   },
   {
     icon: Settings,
@@ -44,11 +44,11 @@ const skillCategories = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-20 bg-gradient-to-br from-green-50 via-white to-green-50 relative overflow-hidden">
-      {/* Football field pattern background */}
-      <div className="absolute inset-0 opacity-5">
-        <div className="absolute inset-0 bg-[repeating-linear-gradient(0deg,transparent,transparent 49px,rgba(34,197,94,0.3) 49px,rgba(34,197,94,0.3) 50px)] bg-[size:50px_50px]"></div>
-        <div className="absolute inset-0 bg-[repeating-linear-gradient(90deg,transparent,transparent 49px,rgba(34,197,94,0.3) 49px,rgba(34,197,94,0.3) 50px)] bg-[size:50px_50px]"></div>
+    <section id="skills" className="py-24 md:py-32 bg-white relative overflow-hidden">
+      {/* Very subtle football field pattern background */}
+      <div className="absolute inset-0 opacity-[0.02]">
+        <div className="absolute inset-0 bg-[repeating-linear-gradient(0deg,transparent,transparent 49px,rgba(34,197,94,0.2) 49px,rgba(34,197,94,0.2) 50px)] bg-[size:50px_50px]"></div>
+        <div className="absolute inset-0 bg-[repeating-linear-gradient(90deg,transparent,transparent 49px,rgba(34,197,94,0.2) 49px,rgba(34,197,94,0.2) 50px)] bg-[size:50px_50px]"></div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -57,18 +57,18 @@ export default function Skills() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-20"
         >
           <motion.span
             initial={{ opacity: 0, scale: 0.8 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            className="inline-block px-4 py-2 bg-gradient-to-r from-green-500 to-emerald-500 text-white rounded-full text-sm font-semibold mb-4"
+                    className="inline-block px-4 py-2 bg-gradient-to-r from-deep-600 to-deep-500 text-white rounded-full text-sm font-semibold mb-6"
           >
             ⚽ Technical Skills
           </motion.span>
           <h2 className="text-4xl md:text-6xl font-bold mb-4">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-600 via-emerald-600 to-teal-600">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-deep-700 via-deep-600 to-deep-500">
               Core Competencies
             </span>
           </h2>

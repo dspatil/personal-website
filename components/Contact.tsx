@@ -9,7 +9,7 @@ const contactMethods = [
     label: 'Email',
     value: 'inbox.dpatil@gmail.com',
     href: 'mailto:inbox.dpatil@gmail.com',
-    color: 'from-blue-500 to-blue-600',
+    color: 'from-deep-600 to-deep-500',
   },
   {
     icon: Phone,
@@ -23,7 +23,7 @@ const contactMethods = [
     label: 'LinkedIn',
     value: 'linkedin.com/in/dpatil1410',
     href: 'https://linkedin.com/in/dpatil1410',
-    color: 'from-blue-600 to-blue-700',
+    color: 'from-deep-500 to-deep-600',
   },
   {
     icon: BookOpen,
@@ -40,7 +40,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="py-20 bg-gradient-to-br from-slate-800 via-blue-900 to-slate-900 relative overflow-hidden">
+    <section id="contact" className="py-24 md:py-32 bg-gradient-to-br from-slate-950 via-deep-950 to-slate-950 relative overflow-hidden">
       {/* Stadium/field background pattern */}
       <div className="absolute inset-0 opacity-10">
         {/* Stadium stands effect */}
@@ -64,13 +64,13 @@ export default function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-20"
         >
           <motion.span
             initial={{ opacity: 0, scale: 0.8 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            className="inline-block px-4 py-2 bg-gradient-to-r from-green-500 to-emerald-500 text-white rounded-full text-sm font-semibold mb-4"
+                    className="inline-block px-4 py-2 bg-gradient-to-r from-deep-600 to-deep-500 text-white rounded-full text-sm font-semibold mb-6"
           >
             ⚽ Let&apos;s Connect
           </motion.span>

@@ -104,7 +104,7 @@ export default function Projects() {
             Featured Projects
           </motion.span>
           <h2 className="text-4xl md:text-6xl font-bold mb-4">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-purple-600 to-cyan-600">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-deep-700 via-deep-600 to-deep-500">
               Key Projects & Implementations
             </span>
           </h2>
@@ -142,7 +142,7 @@ export default function Projects() {
                         </span>
                       </div>
                       <div className="flex items-center gap-3 mb-2">
-                        <span className="text-sm font-semibold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">
+                        <span className="text-sm font-semibold text-transparent bg-clip-text bg-gradient-to-r from-deep-600 to-deep-500">
                           {project.category}
                         </span>
                         {project.company && (

@@ -71,7 +71,7 @@ export default function Navigation() {
                   sizes="48px"
                 />
               </div>
-              <span className="text-xl md:text-2xl font-bold bg-gradient-to-r from-blue-600 via-purple-600 to-cyan-600 bg-clip-text text-transparent hidden sm:inline-block">
+              <span className="text-xl md:text-2xl font-bold bg-gradient-to-r from-deep-600 via-deep-500 to-deep-400 bg-clip-text text-transparent hidden sm:inline-block">
                 DP
               </span>
             </a>
@@ -97,7 +97,7 @@ export default function Navigation() {
                     {isActive && (
                       <motion.div
                         layoutId="activeSection"
-                        className="absolute inset-0 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg -z-10"
+                                className="absolute inset-0 bg-gradient-to-r from-deep-600 to-deep-500 rounded-lg -z-10"
                         transition={{ type: "spring", bounce: 0.2, duration: 0.6 }}
                       />
                     )}
@@ -143,7 +143,7 @@ export default function Navigation() {
                   initial={{ opacity: 0, x: -20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: index * 0.1 }}
-                  className="block px-3 py-2 text-gray-700 hover:text-white hover:bg-gradient-to-r hover:from-blue-600 hover:to-purple-600 rounded-md text-base font-medium transition-all"
+                  className="block px-3 py-2 text-gray-700 hover:text-white hover:bg-gradient-to-r hover:from-deep-600 hover:to-deep-500 rounded-md text-base font-medium transition-all"
                 >
                   {item.name}
                 </motion.a>

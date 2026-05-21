@@ -32,11 +32,11 @@ const highlights = [
 
 export default function About() {
   return (
-    <section id="about" className="py-20 bg-gradient-to-b from-white via-gray-50 to-white relative overflow-hidden">
-      {/* Background decorative elements */}
+    <section id="about" className="py-24 md:py-32 bg-white relative overflow-hidden">
+      {/* Subtle background decorative elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20"></div>
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-purple-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20"></div>
+        <div className="absolute top-0 right-0 w-96 h-96 bg-deep-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
+        <div className="absolute bottom-0 left-0 w-96 h-96 bg-deep-50 rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -45,18 +45,18 @@ export default function About() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-20"
         >
           <motion.span
             initial={{ opacity: 0, scale: 0.8 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            className="inline-block px-4 py-2 bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-full text-sm font-semibold mb-4"
+                    className="inline-block px-4 py-2 bg-gradient-to-r from-deep-600 to-deep-500 text-white rounded-full text-sm font-semibold mb-6"
           >
             ⚽ About Me
           </motion.span>
           <h2 className="text-4xl md:text-6xl font-bold mb-4">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-purple-600 to-cyan-600">
+                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-deep-700 via-deep-600 to-deep-500">
               Driving Innovation
             </span>
             <br />
@@ -73,16 +73,16 @@ export default function About() {
             className="max-w-4xl mx-auto space-y-6"
           >
             <div className="relative">
-              <div className="absolute -inset-4 bg-gradient-to-r from-blue-400 to-purple-400 rounded-2xl blur-xl opacity-20"></div>
+              <div className="absolute -inset-4 bg-gradient-to-r from-deep-400 to-deep-300 rounded-2xl blur-xl opacity-20"></div>
               <div className="relative bg-white/80 backdrop-blur-sm p-8 rounded-2xl border border-gray-200 shadow-xl">
                 <p className="text-lg text-gray-700 mb-4 leading-relaxed">
-                  With <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">13+ years</span> of expertise in DevOps, Cloud Infrastructure, and Automation, I specialize in architecting scalable, enterprise-grade cloud solutions that drive efficiency, cost savings, and operational excellence.
+                  With <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-deep-700 to-deep-600">13+ years</span> of expertise in DevOps, Cloud Infrastructure, and Automation, I specialize in architecting scalable, enterprise-grade cloud solutions that drive efficiency, cost savings, and operational excellence.
                 </p>
                 <p className="text-lg text-gray-700 mb-4 leading-relaxed">
-                  Currently, I&apos;m spearheading <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600">AI/ML-powered innovations</span> at Roche R&D (Science & Research), optimizing digital pathology, data-driven research, and diagnostics using AWS Generative AI services.
+                  Currently, I&apos;m spearheading <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-deep-600 to-deep-500">AI/ML-powered innovations</span> at Roche R&D (Science & Research), optimizing digital pathology, data-driven research, and diagnostics using AWS Generative AI services.
                 </p>
                 <p className="text-lg text-gray-700 mb-4 leading-relaxed">
-                  My expertise spans <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-600 to-blue-600">AWS (7x Certified)</span>, Kubernetes, Terraform, CI/CD pipelines, and AI/ML automation. I&apos;m passionate about leveraging automation, cloud-native technologies, and AI to drive business transformation, with a proven track record of leading large-scale cloud transformations across multiple industries.
+                  My expertise spans <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-deep-500 to-deep-600">AWS (7x Certified)</span>, Kubernetes, Terraform, CI/CD pipelines, and AI/ML automation. I&apos;m passionate about leveraging automation, cloud-native technologies, and AI to drive business transformation, with a proven track record of leading large-scale cloud transformations across multiple industries.
                 </p>
                 <p className="text-lg text-gray-700 leading-relaxed">
                   Beyond technical implementation, I&apos;ve trained and mentored <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-red-600">50+ engineers</span> through DevOps bootcamps, upskilling teams in AWS, Kubernetes, Terraform, and AI-driven cloud solutions. I&apos;ve also optimized SAP Hybris infrastructure for global cruise lines, saving 50+ hours per deployment across 20+ ships.
