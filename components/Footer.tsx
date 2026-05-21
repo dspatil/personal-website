@@ -19,7 +19,7 @@ export default function Footer() {
             © {currentYear} Deepak Shivaji Patil. All rights reserved.
           </p>
           <p className="text-xs text-white/50 mt-2">
-            DevOps & Cloud Architect | 7x AWS Certified | 13+ Years of Excellence
+            AI Systems & Cloud Platform Architect | Gen AI & MLOps Engineer | 7x AWS Certified
           </p>
         </motion.div>
       </div>

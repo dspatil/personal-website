@@ -7,7 +7,7 @@ import { Trophy, Target, Zap, TrendingUp, Users, Award } from 'lucide-react'
 const matchStats = [
   {
     label: 'Years Experience',
-    value: '13+',
+    value: '13.8+',
     icon: Trophy,
     color: 'from-yellow-400 to-orange-500',
     description: 'Career Goals',

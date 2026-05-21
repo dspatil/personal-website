@@ -6,26 +6,26 @@ import { Award, Target, Rocket, Users } from 'lucide-react'
 const highlights = [
   {
     icon: Rocket,
-    title: 'Cloud Migration Leader',
-    description: 'Led migration of £40+ billion asset platform serving 22+ million policies, achieving 99.9% availability',
+    title: 'Multi-Agent AI Architect',
+    description: 'Architected LLM-powered Portfolio Intelligence Expert using LangGraph multi-agent orchestration for pharmaceutical drug-target viability assessment',
     color: 'from-blue-500 to-cyan-500',
   },
   {
     icon: Award,
-    title: 'Cost Optimization Expert',
-    description: 'Saved 40% in cloud costs using auto-scaling, spot instances, and lifecycle policies',
+    title: 'Scientific Data Platform',
+    description: 'Led architecture of airDB, an AIRR scientific data discovery platform using ontology-driven modeling, Neptune GraphDB, and OpenSearch',
     color: 'from-green-500 to-emerald-500',
   },
   {
     icon: Target,
-    title: 'Deployment Acceleration',
-    description: 'Reduced deployment time from 2 days to 60 minutes, accelerating releases by 60%',
+    title: 'Cloud Migration Leader',
+    description: 'Led AWS migration of GBP 40B+ pensions platform serving 22M+ policies, achieving high availability and reducing deployment from days to ~1 hour',
     color: 'from-purple-500 to-pink-500',
   },
   {
     icon: Users,
     title: 'Team Mentor & Leader',
-    description: 'Trained & mentored 50+ engineers through DevOps bootcamps, upskilling teams in AWS, Kubernetes, and AI/ML',
+    description: 'Mentored 50+ engineers through DevOps bootcamps, upskilling teams in AWS, Terraform, CI/CD, Git, GitOps, and production engineering',
     color: 'from-orange-500 to-red-500',
   },
 ]
@@ -76,16 +76,16 @@ export default function About() {
               <div className="absolute -inset-4 bg-gradient-to-r from-deep-400 to-deep-300 rounded-2xl blur-xl opacity-20"></div>
               <div className="relative bg-white/80 backdrop-blur-sm p-8 rounded-2xl border border-gray-200 shadow-xl">
                 <p className="text-lg text-gray-700 mb-4 leading-relaxed">
-                  With <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-deep-700 to-deep-600">13+ years</span> of expertise in DevOps, Cloud Infrastructure, and Automation, I specialize in architecting scalable, enterprise-grade cloud solutions that drive efficiency, cost savings, and operational excellence.
+                  AI Systems, Solutions &amp; Cloud platform architect and <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-deep-700 to-deep-600">GenAI &amp; MLOps engineer</span> with 13.8+ years designing, building, and operating production-grade systems across pharmaceutical R&amp;D, insurance, wealth management, travel commerce, and enterprise platforms.
                 </p>
                 <p className="text-lg text-gray-700 mb-4 leading-relaxed">
-                  Currently, I&apos;m spearheading <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-deep-600 to-deep-500">AI/ML-powered innovations</span> at Roche R&D (Science & Research), optimizing digital pathology, data-driven research, and diagnostics using AWS Generative AI services.
+                  Strong Python, cloud, and platform engineering background with recent hands-on ownership of <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-deep-600 to-deep-500">multi-agent LLM orchestration</span> using LangGraph, LangChain, Claude, MCPs, Docker, and GitLab CI/CD.
                 </p>
                 <p className="text-lg text-gray-700 mb-4 leading-relaxed">
-                  My expertise spans <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-deep-500 to-deep-600">AWS (7x Certified)</span>, Kubernetes, Terraform, CI/CD pipelines, and AI/ML automation. I&apos;m passionate about leveraging automation, cloud-native technologies, and AI to drive business transformation, with a proven track record of leading large-scale cloud transformations across multiple industries.
+                  Known for making system-level architecture decisions, translating ambiguous scientific and business workflows into reliable <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-deep-500 to-deep-600">AI-enabled platforms</span>, and embedding security, observability, governance, and resilience into everyday engineering delivery.
                 </p>
                 <p className="text-lg text-gray-700 leading-relaxed">
-                  Beyond technical implementation, I&apos;ve trained and mentored <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-red-600">50+ engineers</span> through DevOps bootcamps, upskilling teams in AWS, Kubernetes, Terraform, and AI-driven cloud solutions. I&apos;ve also optimized SAP Hybris infrastructure for global cruise lines, saving 50+ hours per deployment across 20+ ships.
+                  <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-red-600">7x AWS certified</span>, including Machine Learning - Specialty, Security - Specialty, and Solutions Architect - Professional, plus Terraform and GCP certifications.
                 </p>
               </div>
             </div>

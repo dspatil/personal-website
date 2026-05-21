@@ -5,13 +5,13 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Deepak Patil | DevOps & Cloud Architect',
-  description: '13+ years of expertise in DevOps, Cloud Infrastructure, and Automation. 7x AWS Certified professional specializing in scalable, enterprise-grade cloud solutions.',
-  keywords: ['DevOps', 'Cloud Architect', 'AWS', 'Kubernetes', 'Terraform', 'CI/CD', 'AI/ML'],
+  title: 'Deepak Patil | AI Systems & Cloud Platform Architect',
+  description: '13.8+ years designing AI systems, cloud platforms, and production-grade solutions. Gen AI & MLOps Engineer specializing in multi-agent LLM orchestration, LangGraph, and enterprise cloud architecture. 7x AWS Certified.',
+  keywords: ['AI Systems Architect', 'Cloud Platform', 'Gen AI', 'MLOps', 'LangGraph', 'LangChain', 'AWS', 'Kubernetes', 'Terraform', 'Multi-Agent LLM', 'DevOps'],
   authors: [{ name: 'Deepak Shivaji Patil' }],
   openGraph: {
-    title: 'Deepak Patil | DevOps & Cloud Architect',
-    description: '13+ years of expertise in DevOps, Cloud Infrastructure, and Automation',
+    title: 'Deepak Patil | AI Systems & Cloud Platform Architect',
+    description: '13.8+ years designing AI systems, cloud platforms, and production-grade solutions. Gen AI & MLOps Engineer.',
     type: 'website',
   },
 }

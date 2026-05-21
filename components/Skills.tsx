@@ -1,43 +1,43 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Cloud, Code, Settings, Database, Shield, Brain } from 'lucide-react'
+import { Cloud, Code, Settings, Database, Shield, Brain, Bot, Lock } from 'lucide-react'
 
 const skillCategories = [
   {
-    icon: Cloud,
-    title: 'Cloud Platforms',
-    skills: ['AWS (7x Certified)', 'GCP', 'Azure', 'Multi-Cloud Architecture'],
+    icon: Bot,
+    title: 'Applied AI / LLM Systems',
+    skills: ['LangGraph & LangChain', 'Claude, MCP & AI Agents', 'RAG & Vector Databases', 'Agentic Workflows & Tool Use', 'AWS Bedrock & SageMaker', 'MLOps, MLFlow & W&B', 'Prompt Engineering & System Design'],
     color: 'from-deep-600 to-deep-500',
   },
   {
     icon: Settings,
-    title: 'DevOps Tools',
-    skills: ['Kubernetes', 'Docker', 'Terraform', 'Jenkins', 'Tekton', 'ArgoCD', 'GitOps'],
+    title: 'Production Engineering',
+    skills: ['Python & APIs', 'Docker & Kubernetes', 'Terraform & GitOps', 'GitLab CI/CD & Jenkins', 'Tekton & ArgoCD', 'Reliability & DR Engineering'],
     color: 'from-green-500 to-green-600',
   },
   {
-    icon: Code,
-    title: 'Programming',
-    skills: ['Python', 'Shell/Bash', 'PowerShell', 'C#', 'Java', 'TypeScript'],
+    icon: Lock,
+    title: 'Responsible AI / Reliability',
+    skills: ['LLM Evaluation & Evals', 'Guardrails & Safety Gates', 'Traceable Evidence Artifacts', 'Auditability & Checkpointing', 'Secure API Orchestration', 'Regulated Data Workflows'],
     color: 'from-purple-500 to-purple-600',
   },
   {
-    icon: Database,
-    title: 'Databases & Data',
-    skills: ['MongoDB', 'Redis', 'DynamoDB', 'PostgreSQL', 'Snowflake', 'NeptuneDB'],
+    icon: Cloud,
+    title: 'Cloud & Data Platforms',
+    skills: ['AWS (7x Certified)', 'GCP & Azure', 'Neptune GraphDB & OpenSearch', 'Snowflake & PostgreSQL', 'OpenMetadata & Unity Catalog', 'QuickSight & DataSync'],
     color: 'from-orange-500 to-orange-600',
   },
   {
     icon: Shield,
-    title: 'Monitoring & Security',
-    skills: ['Datadog', 'ELK Stack', 'Grafana', 'LogzIO', 'CloudWatch', 'WAF'],
+    title: 'Monitoring & Observability',
+    skills: ['Datadog', 'Logz.io & ELK Stack', 'Grafana', 'CloudWatch', 'Enterprise Telemetry', 'Multi-Cloud Monitoring'],
     color: 'from-red-500 to-red-600',
   },
   {
-    icon: Brain,
-    title: 'AI/ML & Automation',
-    skills: ['AWS SageMaker', 'MLFlow', 'Neptune.AI', 'Weights & Biases', 'AWS Bedrock', 'AWS Generative AI'],
+    icon: Code,
+    title: 'Programming & Tools',
+    skills: ['Python', 'Shell/Bash', 'C# / .NET', 'TypeScript', 'GraphQL & REST APIs', 'Git & Bitbucket'],
     color: 'from-pink-500 to-pink-600',
   },
 ]
@@ -73,7 +73,7 @@ export default function Skills() {
             </span>
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Expertise across the full spectrum of cloud, DevOps, and automation technologies
+            Expertise across AI systems, cloud platforms, production engineering, and responsible AI
           </p>
         </motion.div>
 
@@ -118,14 +118,14 @@ export default function Skills() {
           </h3>
           <div className="flex flex-wrap justify-center gap-3">
             {[
-              'Configuration Management (Ansible, Chef, Puppet)',
+              'Multi-Agent Orchestration',
+              'Agent Routing & Delegation',
+              'Evidence Schemas & Artifact Contracts',
+              'AI Gateway (Portkey)',
+              'AgentCore',
+              'Hydra/OmegaConf Configuration',
               'Infrastructure Automation (Packer, Vault)',
-              'Version Control (Git, Bitbucket)',
-              'API Development (GraphQL, REST)',
-              'CI/CD Pipeline Design',
-              'Cost Optimization',
-              'Security Best Practices',
-              'Observability & Monitoring',
+              'Solutions Architecture',
             ].map((skill, index) => (
               <span
                 key={index}

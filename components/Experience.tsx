@@ -8,14 +8,17 @@ const experiences = [
   {
     company: 'Roche',
     location: 'Pune, India',
-    position: 'Tech Lead DevOps',
+    position: 'Tech Lead DevOps & MLOps / Applied AI & Cloud Platform',
     period: 'May 2024 – Present',
     type: 'current',
     achievements: [
-      'Spearheading AI/ML-powered innovations in Science & Research (R&D) team',
-      'Designing solutions using AWS Generative AI for digital pathology and diagnostics',
-      'Leading experimentation with emerging AI/ML frameworks and platforms',
-      'Driving transformative advancements in pharmaceutical and healthcare solutions',
+      'Architected and integrated an LLM-powered Portfolio Intelligence Expert into a LangGraph-based multi-agent orchestrator for pharmaceutical drug-target viability assessment',
+      'Designed MCP-based agent architecture over Streamable HTTP transport, connecting enterprise data platforms through MuleSoft API Gateway with multi-header authentication',
+      'Engineered domain-expert routing and delegation in a parallel multi-agent pipeline producing structured EvidenceBundle and DomainAssessment artifacts',
+      'Led end-to-end architecture of airDB, a research platform for AIRR sequence data using Neptune GraphDB, OpenSearch, and microservices on AWS',
+      'Designed system prompts, skill composition, and evidence schemas with Hydra/OmegaConf for plug-and-play agent registration and dynamic tool discovery',
+      'Drove platform automation using Terraform, Kubernetes, CI/CD pipelines, and automated self-service insights using AWS QuickSight',
+      'Designed AI/ML and AWS Generative AI proof-of-concepts for digital pathology, diagnostics, and data-driven research workflows',
     ],
   },
   {
@@ -24,11 +27,11 @@ const experiences = [
     position: 'Tech Lead DevOps',
     period: 'Jan 2022 – May 2024',
     achievements: [
-      'Led SAP Hybris infrastructure for world\'s leading global cruise line',
-      'Architected enterprise-wide observability across 100+ workloads in multi-cloud (AWS, Azure, OpenShift)',
-      'Automated observability using Datadog, LogzIO, and Terraform, cutting troubleshooting time by 70%',
-      'Implemented CI/CD pipelines using Tekton, ArgoCD, and GitOps for Kubernetes workloads',
-      'Automated observability for SaaS tools (Snowflake, Postgres, Tekton pipelines)',
+      'Architected observability across multi-cloud enterprise estate spanning AWS, Azure, OpenShift, Kubernetes, SaaS platforms, and third-party tools',
+      'Automated Datadog and Logz.io deployment, dashboards, alerting using Terraform, scripts, and reusable automation modules',
+      'Implemented GitOps-based CI/CD for observability using Tekton, ArgoCD, and Kustomize; extended to Snowflake, PostgreSQL, and Azure AKS',
+      'Led DevOps delivery for SAP Hybris infrastructure supporting microservices-based Java application on Kubernetes',
+      'Mentored junior engineers and led platform engineering delivery across automation, monitoring, and reliability initiatives',
     ],
   },
   {
@@ -37,31 +40,29 @@ const experiences = [
     position: 'DevOps Lead',
     period: 'Jan 2017 – Jan 2022',
     achievements: [
-      'Led cloud migration of £40+ billion asset Pensions & Annuity platform serving 22+ million policies',
-      'Achieved 99.9% availability and reduced deployment time from 2 days to 60 minutes',
-      'Optimized AWS cloud costs by 40% using auto-scaling, spot instances, and lifecycle policies',
-      'Accelerated software releases by 60% through automated CI/CD pipelines',
-      'Maintained 24/7 infrastructure for critical wealth management platform',
-      'Migrated 50+ legacy APIs from WCF to GraphQL, improving query performance by 5x',
+      'Led cloud migration of GBP 40B+ pensions and annuity platform from private cloud to AWS, supporting 22M+ policies',
+      'Delivered one-click deployment using Packer, Terraform, Vault, Jenkins, Nexus, Puppet, and blue-green deployment patterns',
+      'Maintained high-availability wealth management platform for major Australian bank with 24x7 operational readiness',
+      'Reduced AWS infrastructure cost through reserved/spot instances, S3 lifecycle policies, and instance right-sizing',
+      'Migrated business-critical content management platforms to AWS with repeatable automation and zero-downtime deployments',
     ],
   },
   {
     company: 'Tavisca Solutions',
     location: 'Pune, India',
-    position: 'Software Developer and DevOps',
+    position: 'Software Developer and DevOps Engineer',
     period: 'Oct 2012 – Dec 2016',
     achievements: [
-      'Built complete CI/CD for enterprise-level hotel booking platform handling millions of searches',
-      'Developed virtual cash system (VCash) handling millions of transactions daily with 99.99% reliability',
-      'Cloud deployment automation using Chef, Packer, Terraform, and Consul',
-      'Built identity, access control, and profile management system (Vexiere)',
-      'Implemented social login, SSO, and multiple account linking functionalities',
+      'Built CI/CD and cloud automation for enterprise hotel booking platforms handling large search and booking volumes',
+      'Designed and automated deployment of Vexiere, an identity and access management platform aligned with PCI, OAuth, and OpenID',
+      'Migrated legacy WCF API products to GraphQL, improving API flexibility and query efficiency',
+      'Developed VCash, a virtual cash and online transaction system for large-scale online travel agencies using C#/.NET',
     ],
   },
 ]
 
 export default function Experience() {
-  const [expandedIndex, setExpandedIndex] = useState<number | null>(0) // First one expanded by default
+  const [expandedIndex, setExpandedIndex] = useState<number | null>(null) // None expanded by default
 
   return (
     <section id="experience" className="py-20 bg-gradient-to-b from-white via-green-50/30 to-white relative overflow-hidden">
@@ -93,7 +94,7 @@ export default function Experience() {
             </span>
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            13+ years of driving innovation and delivering exceptional results
+            13.8+ years of driving innovation and delivering exceptional results
           </p>
         </motion.div>
 

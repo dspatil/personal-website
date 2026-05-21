@@ -118,11 +118,11 @@ export default function Hero() {
           return (
             <motion.div
               key={`ball-${i}`}
-              className="absolute w-10 h-10 md:w-12 md:h-12"
+              className="absolute text-3xl md:text-4xl"
               initial={{
                 x: `${paths[i].x[0]}%`,
                 y: `${paths[i].y[0]}%`,
-                opacity: 0.2,
+                opacity: 0.25,
               }}
               animate={{
                 x: paths[i].x.map(x => `${x}%`),
@@ -136,16 +136,7 @@ export default function Hero() {
                 ease: 'easeInOut',
               }}
             >
-              <div className="w-full h-full bg-gradient-to-br from-white via-gray-200 to-gray-300 rounded-full border-2 border-gray-400 relative overflow-hidden shadow-lg">
-                {/* Football pattern */}
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-6 h-6 md:w-7 md:h-7 border-2 border-gray-500 rounded-full"></div>
-                </div>
-                <div className="absolute top-1/2 left-0 right-0 h-0.5 bg-gray-500"></div>
-                <div className="absolute left-1/2 top-0 bottom-0 w-0.5 bg-gray-500"></div>
-                {/* Shine effect */}
-                <div className="absolute top-2 left-2 w-3 h-3 bg-white/50 rounded-full blur-sm"></div>
-              </div>
+              ⚽
             </motion.div>
           )
         })}
@@ -219,15 +210,15 @@ export default function Hero() {
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     transition={{ duration: 0.6, delay: 0.5 }}
-                    className="text-white block"
+                    className="text-white"
                   >
-                    I&apos;m
+                    I&apos;m{' '}
                   </motion.span>
                   <motion.span
                     initial={{ opacity: 0, scale: 0.8, y: 20 }}
                     animate={{ opacity: 1, scale: 1, y: 0 }}
                     transition={{ duration: 0.8, delay: 0.7, type: "spring", bounce: 0.4 }}
-                    className="block text-transparent bg-clip-text bg-gradient-to-r from-deep-300 via-deep-200 to-deep-400"
+                    className="text-transparent bg-clip-text bg-gradient-to-r from-deep-300 via-deep-200 to-deep-400 whitespace-nowrap"
                   >
                     Deepak Patil
                   </motion.span>
@@ -265,7 +256,7 @@ export default function Hero() {
                     }}
                     className="inline-block bg-gradient-to-r from-deep-300 via-deep-200 to-deep-400 bg-clip-text text-transparent bg-[length:200%_auto]"
                   >
-                    DevOps & Cloud Architect
+                    AI Systems & Cloud Platform Architect
                   </motion.span>
                 </motion.h2>
               </motion.div>
@@ -290,7 +281,7 @@ export default function Hero() {
                   >
                     ⚽
                   </motion.span>
-                  <span className="font-medium">13+ years</span> of expertise in DevOps, Cloud Infrastructure, and Automation
+                  <span className="font-medium">13.8+ years</span> designing AI systems, cloud platforms, and production-grade solutions
                 </motion.p>
                 
                 <motion.p
@@ -306,7 +297,7 @@ export default function Hero() {
                   >
                     🎯
                   </motion.span>
-                  When I&apos;m not architecting cloud solutions, you&apos;ll find me on the football pitch!
+                  Gen AI &amp; MLOps Engineer | Multi-agent LLM orchestration with LangGraph &amp; Claude
                 </motion.p>
               </motion.div>
             </motion.div>
@@ -398,7 +389,7 @@ export default function Hero() {
                 {/* Profile Photo */}
                 <Image
                   src="/images/profile.jpg"
-                  alt="Deepak Patil - DevOps & Cloud Architect"
+                  alt="Deepak Patil - AI Systems & Cloud Platform Architect"
                   fill
                   className="object-cover object-center"
                   priority
@@ -413,7 +404,7 @@ export default function Hero() {
                 transition={{ duration: 0.5, delay: 0.8 }}
                 className="absolute -top-4 -right-4 bg-gradient-to-r from-yellow-400 to-orange-500 text-white px-4 py-2 rounded-full shadow-lg backdrop-blur-md border border-white/20"
               >
-                <span className="text-sm font-bold">13+ Years</span>
+                <span className="text-sm font-bold">13.8+ Years</span>
               </motion.div>
               
             </div>
