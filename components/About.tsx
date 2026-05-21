@@ -57,10 +57,10 @@ export default function About() {
           </motion.span>
           <h2 className="text-4xl md:text-6xl font-bold mb-4">
                     <span className="text-transparent bg-clip-text bg-gradient-to-r from-deep-700 via-deep-600 to-deep-500">
-              Driving Innovation
+              Architecting AI Systems
             </span>
             <br />
-            <span className="text-gray-900">in Cloud & DevOps</span>
+            <span className="text-gray-900">& Cloud Platforms</span>
           </h2>
         </motion.div>
 
